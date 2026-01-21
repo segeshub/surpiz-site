@@ -82,7 +82,6 @@ beat.play();
 // Nabız animasyonu ver
 canvas.classList.add("pulse");
 
-
   err.textContent = "";
   lockCard.classList.add("hidden");
   loveCard.classList.remove("hidden");
