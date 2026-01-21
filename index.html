@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Özel</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="wrap">
+
+    <!-- KİLİT EKRANI -->
+    <section class="card" id="lockCard">
+      <div class="stagger" id="lockContent">
+
+        <h1 class="title">Sadece Senin İçin</h1>
+        <p class="sub">Şifreyi girince açılacak.</p>
+
+        <div class="row">
+          <input id="pass" class="input" type="password" placeholder="Şifre" autocomplete="off" />
+          <button id="btn" class="btn">Aç</button>
+        </div>
+
+        <p id="err" class="err"></p>
+        <p class="hint">İpucu: doğum tarihin</p>
+
+      </div>
+    </section>
+
+    <!-- AÇILAN EKRAN -->
+    <section class="card hidden" id="loveCard">
+      <div class="stagger" id="loveContent">
+
+        <h2 class="title" id="nameLine"></h2>
+        <p class="sub" id="msgLine"></p>
+
+        <canvas id="c"></canvas>
+
+        <div class="footer">
+          <button id="replay" class="btn ghost">Tekrar</button>
+        </div>
+
+      </div>
+    </section>
+    
+<audio id="beat" src="heartbeat.mp3" loop></audio>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

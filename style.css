@@ -1,0 +1,150 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  background: #8b0000; /* koyu kırmızı arka plan */
+}
+
+body {
+  background: red !important;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: radial-gradient(1200px 600px at 50% 0%, #ffe6ef, #0b0b10);
+  color: #fff;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  text-align: center;
+}
+
+.wrap {
+  width: min(900px, 90vw);
+}
+
+.card {
+  background: rgba(255, 0, 0, 0.35);
+  border-radius: 25px;
+  padding: 40px;
+  box-shadow: 0 0 40px rgba(255, 0, 0, 0.6);
+  max-width: 700px;
+  margin: auto;
+}
+
+
+.title {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.sub {
+  font-size: 18px;
+  opacity: 0.9;
+}
+
+.row {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.input {
+  padding: 12px 15px;
+  border-radius: 10px;
+  border: none;
+  font-size: 16px;
+}
+
+.btn {
+  padding: 12px 18px;
+  border-radius: 10px;
+  border: none;
+  background: #ff2d75;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #ff145f;
+}
+
+.hidden {
+  display: none;
+}
+
+#c {
+  width: 100%;
+  height: 520px;
+  display:block;
+  border-radius: 16px;
+  background: transparent;
+  margin: 18px auto 0;
+}
+
+.footer {
+  margin-top: 20px;
+}
+
+#c {
+  height: 420px;
+}
+
+/* Yazı giriş animasyonu */
+.fade-in-up {
+  opacity: 0;
+  transform: translateY(10px);
+  animation: fadeInUp 700ms ease forwards;
+}
+
+.fade-delay-1 { animation-delay: 120ms; }
+.fade-delay-2 { animation-delay: 260ms; }
+.fade-delay-3 { animation-delay: 420ms; }
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* İstersen çok hafif “nefes” efekti (abartma) */
+.breathe {
+  animation: breathe 3.2s ease-in-out infinite;
+}
+
+@keyframes breathe {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.88; }
+}
+
+/* Kart içindeki her öğe sırayla görünsün */
+.stagger > * {
+  opacity: 0;
+  transform: translateY(10px);
+  animation: fadeInUp 700ms ease forwards;
+}
+
+/* Sıralı gecikme (ilk 12 öğe için) */
+.stagger > *:nth-child(1)  { animation-delay: 80ms;  }
+.stagger > *:nth-child(2)  { animation-delay: 160ms; }
+.stagger > *:nth-child(3)  { animation-delay: 240ms; }
+.stagger > *:nth-child(4)  { animation-delay: 320ms; }
+.stagger > *:nth-child(5)  { animation-delay: 400ms; }
+.stagger > *:nth-child(6)  { animation-delay: 480ms; }
+.stagger > *:nth-child(7)  { animation-delay: 560ms; }
+.stagger > *:nth-child(8)  { animation-delay: 640ms; }
+.stagger > *:nth-child(9)  { animation-delay: 720ms; }
+.stagger > *:nth-child(10) { animation-delay: 800ms; }
+.stagger > *:nth-child(11) { animation-delay: 880ms; }
+.stagger > *:nth-child(12) { animation-delay: 960ms; }
+
+@keyframes fadeInUp {
+  to { opacity: 1; transform: translateY(0); }
+}
